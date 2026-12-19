@@ -18,7 +18,7 @@ nome: Gustavo Laube Schwartz
 cargo: Analista de Desenvolvimento JR
 empresa: Autvix
 formacao:
-  - Sistemas de Informacao (3/8) — IFES Serra
+  - Sistemas de Informacao (4/8) — IFES Serra
   - Tecnico em Informatica (concluido) — IFES Serra
   - Tecnico em Manutencao e Suporte em Informatica (concluido) — IFES Serra
 interesses: [Python, APIs REST, SQL, DevOps, Open Source]
