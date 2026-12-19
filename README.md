@@ -15,8 +15,8 @@
 
 ```yaml
 nome: Gustavo Laube Schwartz
-cargo: Analista de Desenvolvimento JR
-empresa: Autvix
+cargo: Desenvoveldor de sistemas de informação e Agentes de IA
+empresa: ASC CONSULTORIA
 formacao:
   - Sistemas de Informacao (4/8) — IFES Serra
   - Tecnico em Informatica (concluido) — IFES Serra
